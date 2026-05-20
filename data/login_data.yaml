@@ -1,0 +1,8 @@
+# data/login_data.yaml
+- username: "standard_user"
+  password: "secret_sauce"
+  expected: "success"
+
+- username: "standard_user"
+  password: "error_password"
+  expected: "Username and password do not match"
